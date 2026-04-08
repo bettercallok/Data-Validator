@@ -294,27 +294,3 @@ python3 main.py validate output/UserSchemaValidator.py --data '{...}'
 pip install -r requirements.txt
 python3 -m pytest tests/ -v
 ```
-
-## Contributing
-
-Contributions are welcome! To contribute:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Make your changes and add tests
-4. Run tests: `python3 -m pytest tests/ -v`
-5. Commit changes: `git commit -am 'Add your feature'`
-6. Push to branch: `git push origin feature/your-feature`
-7. Create a Pull Request
-
-## License
-
-This project is open source and available under the MIT License.
-
-## Support
-
-For issues, questions, or suggestions, please open an [issue](https://github.com/YOUR_USERNAME/Data-Validator/issues) on GitHub.
-
----
-
-**Happy validating! 🚀**
