@@ -148,3 +148,7 @@ Thumbs.db
 # Project specific
 .env.local
 .env.*.local
+
+# Generated output files and intermediate representations
+output/
+*_ir.json
