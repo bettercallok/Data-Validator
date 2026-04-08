@@ -1,0 +1,9 @@
+   1: # ────────────────────────────────────────────────
+   2: # Sample Schema: User
+   3: # ────────────────────────────────────────────────
+   4: define UserSchema {
+   5:     username: String, required,
+   6:     age: Integer, Range(1, 150), required,
+   7:     email: String, Pattern("^[^@]+@[^@]+\.[^@]+$"), required,
+   8:     role: String, Enum("admin", "editor", "viewer"), optional
+   9: }

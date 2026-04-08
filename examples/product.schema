@@ -1,0 +1,8 @@
+# ────────────────────────────────────────────────
+# Sample Schema: Product
+# ────────────────────────────────────────────────
+define ProductSchema {
+    sku: String, Pattern("^[A-Z]{3}-\\d{5}$"), required,
+    price: Float, Range(0.01, 99999.99), required,
+    in_stock: Boolean, optional
+}
